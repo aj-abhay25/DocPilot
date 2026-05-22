@@ -1,0 +1,15 @@
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+PyPDF2
+python-dotenv
+streamlit
+faiss-cpu
+altair
+scikit-learn
+python-docx
+python-pptx
+pandas
+openpyxl
+streamlit-mermaid
